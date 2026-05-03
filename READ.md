@@ -1,0 +1,24 @@
+# 🚀 Java 26: Vector API (JEP 529) Demo
+
+Este repositório demonstra o uso prático da **Vector API** (em estágio de incubação no Java 26).
+O objetivo deste código é mostrar a diferença de performance e paradigma entre o processamento escalar tradicional e o processamento vetorial utilizando instruções **SIMD** (Single Instruction, Multiple Data) diretamente no processador.
+
+## 🧠 O que este código faz?
+Ele pega dois arrays de números inteiros e realiza a soma matemática deles de forma paralela nos registradores da CPU, agrupando e processando 8 números simultaneamente em um único ciclo de clock.
+
+## 🛠️ Tecnologias Utilizadas
+* **Java 26** (OpenJDK)
+* **Maven** (Gerenciamento de dependências e build)
+* **IntelliJ IDEA**
+
+## ⚙️ Como executar este projeto
+
+Como a Vector API é um recurso experimental, você precisa habilitar os módulos de incubação.
+
+**Pré-requisitos:** Ter o JDK 26 instalado.
+
+**Pelo Terminal (usando Maven):**
+1. Clone o repositório.
+2. Na raiz do projeto, execute:
+```bash
+mvn clean compile exec:java
