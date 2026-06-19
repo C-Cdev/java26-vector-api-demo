@@ -1,4 +1,4 @@
-package com.caiomelo.ia; // Verifique se o nome do pacote bate com a pasta que você criou
+package com.caiomelo.ia; 
 
 import jdk.incubator.vector.IntVector;
 import jdk.incubator.vector.VectorSpecies;
